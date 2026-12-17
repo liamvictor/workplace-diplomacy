@@ -527,7 +527,7 @@
     filterPills: Array.from(document.querySelectorAll('.filter-pill')),
     consultationForm: document.getElementById('mktoForm_consultation'),
     consultationSuccess: document.getElementById('consultation-success'),
-    btnConsultationReset: document.getElementById('btn-consultation-reset'),
+    btnConsultationHome: document.getElementById('btn-consultation-home'),
     btnConsultationBack: document.getElementById('btn-consultation-back'),
     btnFooterConsultation: document.getElementById('btn-footer-consultation'),
     btnFooterReturn: document.getElementById('btn-footer-return'),
@@ -1551,21 +1551,11 @@
       });
     }
 
-    if (dom.btnConsultationReset) {
-      dom.btnConsultationReset.addEventListener('click', () => {
-        if (dom.consultationForm) {
-          dom.consultationForm.reset();
-          dom.consultationForm.hidden = false;
-          dom.consultationForm.querySelectorAll('input[required]').forEach((input) => {
-            input.classList.remove('is-invalid');
-            input.setAttribute('aria-invalid', 'false');
-            const err = document.getElementById(`error-${input.id}`);
-            if (err) err.textContent = '';
-          });
-        }
-        if (dom.consultationSuccess) {
-          dom.consultationSuccess.hidden = true;
-        }
+    if (dom.btnConsultationHome) {
+      dom.btnConsultationHome.addEventListener('click', () => {
+        resetFlowchart();
+        setView('guided');
+        window.scrollTo({ top: 0, behavior: 'smooth' });
       });
     }
 
