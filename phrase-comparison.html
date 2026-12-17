@@ -1,0 +1,592 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>Phrase Comparison | Diplomatic Response Flowchart</title>
+  <meta name="description" content="Side-by-side comparison of the original phrases and all four generated diplomatic responses for each branch." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,400..700;1,400..700&family=Hanuman:wght@400;700;900&display=swap" rel="stylesheet" />
+  <script>
+    (function () {
+      try {
+        if (localStorage.getItem('flowchart-theme') === 'dark') {
+          document.documentElement.setAttribute('data-theme', 'dark');
+        }
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="styles.css" />
+  <style>
+    .comparison-header {
+      margin-bottom: 1.5rem;
+    }
+
+    .comparison-header h1 {
+      font-family: var(--font-serif);
+      font-size: clamp(1.6rem, 2.8vw, 2.15rem);
+      font-weight: 700;
+      line-height: 1.24;
+      color: var(--text-primary);
+      margin-bottom: 0.35rem;
+    }
+
+    .comparison-lead {
+      color: var(--text-secondary);
+      font-size: 0.96rem;
+      max-width: 720px;
+    }
+
+    .comparison-table-wrap {
+      background: var(--surface-card);
+      border: 1px solid var(--border-subtle);
+      border-top: 4px solid var(--accent);
+      border-radius: var(--radius-lg);
+      box-shadow: var(--shadow-card);
+      overflow-x: auto;
+    }
+
+    .comparison-table {
+      width: 100%;
+      border-collapse: collapse;
+      text-align: left;
+      min-width: 820px;
+    }
+
+    .comparison-table thead th {
+      background: var(--cl-navy);
+      color: var(--cl-white);
+      font-size: 0.78rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      padding: 0.95rem 1.15rem;
+      border-bottom: 2px solid var(--cl-yellow);
+    }
+
+    .comparison-table tbody td {
+      padding: 1.2rem 1.15rem;
+      vertical-align: top;
+      border-bottom: 1px solid var(--border-subtle);
+      font-size: 0.92rem;
+      line-height: 1.5;
+    }
+
+    .comparison-table tbody tr:last-child td {
+      border-bottom: none;
+    }
+
+    .comparison-table tbody tr:nth-child(even) {
+      background: var(--surface-soft);
+    }
+
+    .comparison-meta {
+      width: 19%;
+    }
+
+    .comparison-original {
+      width: 29%;
+    }
+
+    .comparison-generated {
+      width: 52%;
+    }
+
+    .comparison-title {
+      font-family: var(--font-serif);
+      font-weight: 700;
+      font-size: 1rem;
+      color: var(--text-primary);
+      margin-bottom: 0.45rem;
+    }
+
+    .phrase-quote {
+      font-family: var(--font-serif);
+      font-weight: 700;
+      font-size: 0.96rem;
+      line-height: 1.44;
+      color: var(--text-primary);
+      margin-bottom: 0.35rem;
+    }
+
+    .phrase-subtext {
+      font-size: 0.83rem;
+      color: var(--text-secondary);
+      font-style: italic;
+    }
+
+    .phrase-subtext strong {
+      font-style: normal;
+      color: var(--text-primary);
+      font-weight: 600;
+    }
+
+    .generated-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 0.85rem;
+    }
+
+    .generated-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 0.65rem;
+      padding-bottom: 0.85rem;
+      border-bottom: 1px dashed var(--border-subtle);
+    }
+
+    .generated-item:last-child {
+      padding-bottom: 0;
+      border-bottom: none;
+    }
+
+    .option-badge {
+      flex-shrink: 0;
+      width: 22px;
+      height: 22px;
+      border-radius: 50%;
+      background: var(--accent-tint);
+      border: 1px solid var(--accent-border);
+      color: var(--accent);
+      font-size: 0.74rem;
+      font-weight: 700;
+      display: grid;
+      place-items: center;
+      margin-top: 0.12rem;
+    }
+  </style>
+</head>
+<body>
+  <header class="app-header">
+    <div class="header-inner">
+      <div class="brand">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="3" y="3" width="7" height="5" rx="1.5"></rect>
+            <rect x="14" y="16" width="7" height="5" rx="1.5"></rect>
+            <rect x="3" y="16" width="7" height="5" rx="1.5"></rect>
+            <path d="M6.5 8v3.5a2 2 0 0 0 2 2h7a2 2 0 0 1 2 2V16"></path>
+            <path d="M6.5 11.5V16"></path>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-title">Diplomatic Response Flowchart</span>
+          <span class="brand-subtitle">Internal phrase comparison reference</span>
+        </span>
+      </div>
+    </div>
+  </header>
+
+  <main class="main-shell">
+    <div class="comparison-header">
+      <h1>Original vs Generated Phrases</h1>
+      <p class="comparison-lead">
+        Side-by-side comparison of each original reference phrase alongside all four original British English options generated for that branch.
+      </p>
+    </div>
+
+    <div class="comparison-table-wrap">
+      <table class="comparison-table">
+        <thead>
+          <tr>
+            <th scope="col" class="comparison-meta">Branch</th>
+            <th scope="col" class="comparison-original">Original Phrase</th>
+            <th scope="col" class="comparison-generated">Generated Responses (4 Options)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>
+              <div class="comparison-title">The Calendar Shield</div>
+              <span class="category-pill cat-time">Meetings &amp; Time</span>
+            </td>
+            <td>
+              <p class="phrase-quote">"Perhaps we should establish whether this requires a meeting before putting something in everyone's diary."</p>
+              <p class="phrase-subtext"><strong>Subtext:</strong> This could have been a three-line email and you know it.</p>
+            </td>
+            <td>
+              <ol class="generated-list">
+                <li class="generated-item">
+                  <span class="option-badge">1</span>
+                  <div>
+                    <p class="phrase-quote">"Before we add another call to everyone's diaries, it might be worth checking whether we can settle this over email."</p>
+                    <p class="phrase-subtext"><strong>Subtext:</strong> A quick message would sort this out without hijacking half an hour of everyone's day.</p>
+                  </div>
+                </li>
+                <li class="generated-item">
+                  <span class="option-badge">2</span>
+                  <div>
+                    <p class="phrase-quote">"Could you share a brief outline of the agenda first so we can see whether a meeting is genuinely needed?"</p>
+                    <p class="phrase-subtext"><strong>Subtext:</strong> If you cannot summarise the point in two sentences, we definitely do not need twelve people on a call.</p>
+                  </div>
+                </li>
+                <li class="generated-item">
+                  <span class="option-badge">3</span>
+                  <div>
+                    <p class="phrase-quote">"Given how full everyone's diaries are this week, let's try resolving this asynchronously before booking time in."</p>
+                    <p class="phrase-subtext"><strong>Subtext:</strong> Nobody has a spare half hour for something we can settle in three messages.</p>
+                  </div>
+                </li>
+                <li class="generated-item">
+                  <span class="option-badge">4</span>
+                  <div>
+                    <p class="phrase-quote">"I suspect we can cover this much more quickly in a short email thread rather than pulling the whole group onto a call."</p>
+                    <p class="phrase-subtext"><strong>Subtext:</strong> Please spare us all the calendar invite and just type out your question.</p>
+                  </div>
+                </li>
+              </ol>
+            </td>
+          </tr>
+
+          <tr>
+            <td>
+              <div class="comparison-title">The Closed Loop</div>
+              <span class="category-pill cat-time">Meetings &amp; Time</span>
+            </td>
+            <td>
+              <p class="phrase-quote">"I'm happy to revisit this conversation when there's something new to discuss."</p>
+              <p class="phrase-subtext"><strong>Subtext:</strong> We have already talked this to death. Come back with new facts or leave it alone.</p>
+            </td>
+            <td>
+              <ol class="generated-list">
+                <li class="generated-item">
+                  <span class="option-badge">1</span>
+                  <div>
+                    <p class="phrase-quote">"Once there are new developments to factor in, I will be glad to look at this again."</p>
+                    <p class="phrase-subtext"><strong>Subtext:</strong> We went round this loop last week. Please bring fresh facts next time, or let it rest.</p>
+                  </div>
+                </li>
+                <li class="generated-item">
+                  <span class="option-badge">2</span>
+                  <div>
+                    <p class="phrase-quote">"Unless fresh evidence has come to light, I think we are best served sticking with the decision we already reached."</p>
+                    <p class="phrase-subtext"><strong>Subtext:</strong> Nothing has changed since Tuesday, and repeating the same points will not change the outcome.</p>
+                  </div>
+                </li>
+                <li class="generated-item">
+                  <span class="option-badge">3</span>
+                  <div>
+                    <p class="phrase-quote">"We explored this thoroughly last time, so I would suggest we only reopen the conversation if the underlying facts change."</p>
+                    <p class="phrase-subtext"><strong>Subtext:</strong> We already debated this for an hour. Asking again will not produce a different answer.</p>
+                  </div>
+                </li>
+                <li class="generated-item">
+                  <span class="option-badge">4</span>
+                  <div>
+                    <p class="phrase-quote">"For now our previous agreement still stands, though do flag if anything material shifts down the line."</p>
+                    <p class="phrase-subtext"><strong>Subtext:</strong> This matter is closed until reality actually changes.</p>
+                  </div>
+                </li>
+              </ol>
+            </td>
+          </tr>
+
+          <tr>
+            <td>
+              <div class="comparison-title">The Gentle Gavel</div>
+              <span class="category-pill cat-time">Meetings &amp; Time</span>
+            </td>
+            <td>
+              <p class="phrase-quote">"I think we need to be mindful of everyone's time."</p>
+              <p class="phrase-subtext"><strong>Subtext:</strong> Wrap it up, please - we all have actual work to do.</p>
+            </td>
+            <td>
+              <ol class="generated-list">
+                <li class="generated-item">
+                  <span class="option-badge">1</span>
+                  <div>
+                    <p class="phrase-quote">"To make sure we respect everyone's schedule, let's bring this to a close and confirm the next steps."</p>
+                    <p class="phrase-subtext"><strong>Subtext:</strong> Please wrap this up, as the rest of us still have day jobs to do.</p>
+                  </div>
+                </li>
+                <li class="generated-item">
+                  <span class="option-badge">2</span>
+                  <div>
+                    <p class="phrase-quote">"Conscious of the clock, shall we draw a line under this discussion and agree on who is taking the actions?"</p>
+                    <p class="phrase-subtext"><strong>Subtext:</strong> We have been talking in circles for twenty minutes. Let's end this mercifully.</p>
+                  </div>
+                </li>
+                <li class="generated-item">
+                  <span class="option-badge">3</span>
+                  <div>
+                    <p class="phrase-quote">"In the interest of giving everyone back a few minutes before their next commitment, let's summarise and finish up."</p>
+                    <p class="phrase-subtext"><strong>Subtext:</strong> Please stop talking so we can all escape to our actual work.</p>
+                  </div>
+                </li>
+                <li class="generated-item">
+                  <span class="option-badge">4</span>
+                  <div>
+                    <p class="phrase-quote">"I think we have covered the key points here, so let's capture the final actions and let everyone get back to their afternoon."</p>
+                    <p class="phrase-subtext"><strong>Subtext:</strong> Everything useful was said ten minutes ago. Time to call it.</p>
+                  </div>
+                </li>
+              </ol>
+            </td>
+          </tr>
+
+          <tr>
+            <td>
+              <div class="comparison-title">The Classic Receipt</div>
+              <span class="category-pill cat-info">Info &amp; Ownership</span>
+            </td>
+            <td>
+              <p class="phrase-quote">"As outlined in my previous email, all the information you need has already been provided."</p>
+              <p class="phrase-subtext"><strong>Subtext:</strong> Scroll up and read the email I already spent twenty minutes writing.</p>
+            </td>
+            <td>
+              <ol class="generated-list">
+                <li class="generated-item">
+                  <span class="option-badge">1</span>
+                  <div>
+                    <p class="phrase-quote">"For ease of reference, the full details are set out in the message I sent over earlier."</p>
+                    <p class="phrase-subtext"><strong>Subtext:</strong> Please scroll up and read the thorough reply I have already written for you.</p>
+                  </div>
+                </li>
+                <li class="generated-item">
+                  <span class="option-badge">2</span>
+                  <div>
+                    <p class="phrase-quote">"I have forwarded my earlier note below so you have all the figures to hand in one place."</p>
+                    <p class="phrase-subtext"><strong>Subtext:</strong> It has been sitting unread in your inbox since Monday morning.</p>
+                  </div>
+                </li>
+                <li class="generated-item">
+                  <span class="option-badge">3</span>
+                  <div>
+                    <p class="phrase-quote">"Everything you are asking about is covered in my previous update; do let me know if any specific point needs further clarification."</p>
+                    <p class="phrase-subtext"><strong>Subtext:</strong> Try reading the email I already sent before asking me to type it all out a second time.</p>
+                  </div>
+                </li>
+                <li class="generated-item">
+                  <span class="option-badge">4</span>
+                  <div>
+                    <p class="phrase-quote">"To save us duplicating effort, you will find the complete breakdown in the email I shared with you earlier this week."</p>
+                    <p class="phrase-subtext"><strong>Subtext:</strong> I spent twenty minutes writing that answer once, and I have no intention of writing it twice.</p>
+                  </div>
+                </li>
+              </ol>
+            </td>
+          </tr>
+
+          <tr>
+            <td>
+              <div class="comparison-title">The Boundary Bounce</div>
+              <span class="category-pill cat-info">Info &amp; Ownership</span>
+            </td>
+            <td>
+              <p class="phrase-quote">"I'm happy to support, but I think ownership of this should remain with you."</p>
+              <p class="phrase-subtext"><strong>Subtext:</strong> Not my circus, not my monkeys. Nice try, though.</p>
+            </td>
+            <td>
+              <ol class="generated-list">
+                <li class="generated-item">
+                  <span class="option-badge">1</span>
+                  <div>
+                    <p class="phrase-quote">"I am glad to offer advice along the way, though this piece of work sits firmly within your remit."</p>
+                    <p class="phrase-subtext"><strong>Subtext:</strong> Nice attempt at passing the parcel, but this deliverable is still yours.</p>
+                  </div>
+                </li>
+                <li class="generated-item">
+                  <span class="option-badge">2</span>
+                  <div>
+                    <p class="phrase-quote">"I can certainly sense-check a draft once you have pulled it together, as you are best placed to lead on this."</p>
+                    <p class="phrase-subtext"><strong>Subtext:</strong> You do the actual work first, and then I will happily glance over it.</p>
+                  </div>
+                </li>
+                <li class="generated-item">
+                  <span class="option-badge">3</span>
+                  <div>
+                    <p class="phrase-quote">"While I am happy to provide input where helpful, the responsibility for delivering this needs to stay with your team."</p>
+                    <p class="phrase-subtext"><strong>Subtext:</strong> Helping out does not mean quietly adopting your entire to-do list.</p>
+                  </div>
+                </li>
+                <li class="generated-item">
+                  <span class="option-badge">4</span>
+                  <div>
+                    <p class="phrase-quote">"I am afraid my bandwidth is committed elsewhere, so I will leave this in your capable hands to take forward."</p>
+                    <p class="phrase-subtext"><strong>Subtext:</strong> That is your job, not mine, and I am politely handing it straight back.</p>
+                  </div>
+                </li>
+              </ol>
+            </td>
+          </tr>
+
+          <tr>
+            <td>
+              <div class="comparison-title">The Polite "Google It"</div>
+              <span class="category-pill cat-info">Info &amp; Ownership</span>
+            </td>
+            <td>
+              <p class="phrase-quote">"I'd encourage you to explore the resources available to you before coming back to me."</p>
+              <p class="phrase-subtext"><strong>Subtext:</strong> Have you considered searching the intranet, reading the docs, or trying Google first?</p>
+            </td>
+            <td>
+              <ol class="generated-list">
+                <li class="generated-item">
+                  <span class="option-badge">1</span>
+                  <div>
+                    <p class="phrase-quote">"It is worth having a quick look through the shared documentation first, and then do let me know if anything remains unclear."</p>
+                    <p class="phrase-subtext"><strong>Subtext:</strong> The answer is sitting in the handbook or the top search result. Please try looking first.</p>
+                  </div>
+                </li>
+                <li class="generated-item">
+                  <span class="option-badge">2</span>
+                  <div>
+                    <p class="phrase-quote">"You should find a straightforward answer in the team handbook, which is usually the quickest place to start."</p>
+                    <p class="phrase-subtext"><strong>Subtext:</strong> It would have taken you less time to search the wiki than to message me.</p>
+                  </div>
+                </li>
+                <li class="generated-item">
+                  <span class="option-badge">3</span>
+                  <div>
+                    <p class="phrase-quote">"Before we spend time digging into this together, could you check the existing guidance and let me know what is still missing?"</p>
+                    <p class="phrase-subtext"><strong>Subtext:</strong> Please demonstrate even a tiny bit of self-service before treating me as a human search engine.</p>
+                  </div>
+                </li>
+                <li class="generated-item">
+                  <span class="option-badge">4</span>
+                  <div>
+                    <p class="phrase-quote">"Most of the details are already documented in our knowledge base, so I would recommend starting there first."</p>
+                    <p class="phrase-subtext"><strong>Subtext:</strong> We wrote the documentation specifically so you would not have to ask this exact question.</p>
+                  </div>
+                </li>
+              </ol>
+            </td>
+          </tr>
+
+          <tr>
+            <td>
+              <div class="comparison-title">The Diplomatic Deflection</div>
+              <span class="category-pill cat-boundaries">Scope &amp; Boundaries</span>
+            </td>
+            <td>
+              <p class="phrase-quote">"I appreciate your input, but I'm comfortable with the approach I've taken."</p>
+              <p class="phrase-subtext"><strong>Subtext:</strong> Thank you for the unsolicited feedback, which I will now politely ignore.</p>
+            </td>
+            <td>
+              <ol class="generated-list">
+                <li class="generated-item">
+                  <span class="option-badge">1</span>
+                  <div>
+                    <p class="phrase-quote">"Thank you for sharing your perspective; having weighed up the options, I will be proceeding as planned."</p>
+                    <p class="phrase-subtext"><strong>Subtext:</strong> Your unsolicited advice has been noted and quietly set aside.</p>
+                  </div>
+                </li>
+                <li class="generated-item">
+                  <span class="option-badge">2</span>
+                  <div>
+                    <p class="phrase-quote">"I have taken your comments on board, though I remain confident that our current direction is the right one."</p>
+                    <p class="phrase-subtext"><strong>Subtext:</strong> Thanks for the backseat driving, but I am keeping both hands on the wheel.</p>
+                  </div>
+                </li>
+                <li class="generated-item">
+                  <span class="option-badge">3</span>
+                  <div>
+                    <p class="phrase-quote">"It is always useful to hear another view, even when the evidence still points us towards the original approach."</p>
+                    <p class="phrase-subtext"><strong>Subtext:</strong> I heard your opinion, compared it with the facts, and decided to carry on as before.</p>
+                  </div>
+                </li>
+                <li class="generated-item">
+                  <span class="option-badge">4</span>
+                  <div>
+                    <p class="phrase-quote">"I appreciate you taking the time to look over this, and I am satisfied that the existing solution meets the brief."</p>
+                    <p class="phrase-subtext"><strong>Subtext:</strong> Nobody asked for a redesign, and the work is staying exactly as it is.</p>
+                  </div>
+                </li>
+              </ol>
+            </td>
+          </tr>
+
+          <tr>
+            <td>
+              <div class="comparison-title">The Eisenhower Check</div>
+              <span class="category-pill cat-boundaries">Scope &amp; Boundaries</span>
+            </td>
+            <td>
+              <p class="phrase-quote">"I think it's important that we distinguish between urgency and importance."</p>
+              <p class="phrase-subtext"><strong>Subtext:</strong> Your poor planning does not constitute an emergency on my end.</p>
+            </td>
+            <td>
+              <ol class="generated-list">
+                <li class="generated-item">
+                  <span class="option-badge">1</span>
+                  <div>
+                    <p class="phrase-quote">"Before we drop higher-priority work, let's be clear on what genuinely requires immediate action and what can wait."</p>
+                    <p class="phrase-subtext"><strong>Subtext:</strong> Marking a routine request as urgent in capital letters does not turn it into a crisis.</p>
+                  </div>
+                </li>
+                <li class="generated-item">
+                  <span class="option-badge">2</span>
+                  <div>
+                    <p class="phrase-quote">"If we treat this as top priority today, could you confirm which of our agreed deliverables you would like us to pause?"</p>
+                    <p class="phrase-subtext"><strong>Subtext:</strong> Everything cannot be urgent at once, so pick what you want delayed.</p>
+                  </div>
+                </li>
+                <li class="generated-item">
+                  <span class="option-badge">3</span>
+                  <div>
+                    <p class="phrase-quote">"To make sure we focus on the highest-impact items first, let's review how this ranks alongside our existing commitments."</p>
+                    <p class="phrase-subtext"><strong>Subtext:</strong> Your minor panic does not automatically jump to the front of the queue.</p>
+                  </div>
+                </li>
+                <li class="generated-item">
+                  <span class="option-badge">4</span>
+                  <div>
+                    <p class="phrase-quote">"Let's separate what is genuinely time-critical from what simply feels pressing so we can allocate effort sensibly."</p>
+                    <p class="phrase-subtext"><strong>Subtext:</strong> Take a deep breath; nothing here is actually on fire.</p>
+                  </div>
+                </li>
+              </ol>
+            </td>
+          </tr>
+
+          <tr>
+            <td>
+              <div class="comparison-title">The Reality Check</div>
+              <span class="category-pill cat-boundaries">Scope &amp; Boundaries</span>
+            </td>
+            <td>
+              <p class="phrase-quote">"I'm not sure your expectations are aligned with the resources and time available."</p>
+              <p class="phrase-subtext"><strong>Subtext:</strong> You are asking for a miracle with two pounds and an afternoon.</p>
+            </td>
+            <td>
+              <ol class="generated-list">
+                <li class="generated-item">
+                  <span class="option-badge">1</span>
+                  <div>
+                    <p class="phrase-quote">"What is being asked goes well beyond what our current capacity and timeframe can realistically deliver."</p>
+                    <p class="phrase-subtext"><strong>Subtext:</strong> You are asking for a five-star launch on a shoestring budget by Friday afternoon.</p>
+                  </div>
+                </li>
+                <li class="generated-item">
+                  <span class="option-badge">2</span>
+                  <div>
+                    <p class="phrase-quote">"Given our existing resources and deadline, we will need to either narrow the scope or extend the schedule."</p>
+                    <p class="phrase-subtext"><strong>Subtext:</strong> You can have it fast, cheap, or comprehensive, but not all three at once.</p>
+                  </div>
+                </li>
+                <li class="generated-item">
+                  <span class="option-badge">3</span>
+                  <div>
+                    <p class="phrase-quote">"To deliver this to the standard you are expecting, we would need significantly more time or additional support on the team."</p>
+                    <p class="phrase-subtext"><strong>Subtext:</strong> Miracles are not currently included in this quarter's headcount.</p>
+                  </div>
+                </li>
+                <li class="generated-item">
+                  <span class="option-badge">4</span>
+                  <div>
+                    <p class="phrase-quote">"I want to be upfront early on: the current brief is not achievable within the time and budget we have available."</p>
+                    <p class="phrase-subtext"><strong>Subtext:</strong> Let's acknowledge the laws of physics now rather than pretending on Thursday night.</p>
+                  </div>
+                </li>
+              </ol>
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </main>
+</body>
+</html>

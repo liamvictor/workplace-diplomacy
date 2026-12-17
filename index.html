@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Diplomatic Response Flowchart | Corporate Translation Guide</title>
+  <meta name="description" content="Answer a few quick questions to find the most politely devastating corporate response for any workplace situation." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,400..700;1,400..700&family=Hanuman:wght@400;700;900&display=swap" rel="stylesheet" />
+  <script>
+    (function () {
+      try {
+        if (localStorage.getItem('flowchart-theme') === 'dark') {
+          document.documentElement.setAttribute('data-theme', 'dark');
+        }
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="styles.css" />
+  <script src="flowchart.js" defer></script>
+</head>
+<body>
+  <header class="app-header">
+    <div class="header-inner">
+      <a href="#top" class="brand" id="brand-reset" aria-label="Reset flowchart to start">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="3" y="3" width="7" height="5" rx="1.5"></rect>
+            <rect x="14" y="16" width="7" height="5" rx="1.5"></rect>
+            <rect x="3" y="16" width="7" height="5" rx="1.5"></rect>
+            <path d="M6.5 8v3.5a2 2 0 0 0 2 2h7a2 2 0 0 1 2 2V16"></path>
+            <path d="M6.5 11.5V16"></path>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-title">Diplomatic Response Flowchart</span>
+          <span class="brand-subtitle">Professional phrasing for testing moments</span>
+        </span>
+      </a>
+
+      <div class="header-controls">
+        <nav class="view-tabs" role="tablist" aria-label="View mode">
+          <button type="button" class="view-tab is-active" role="tab" aria-selected="true" data-view="guided" id="tab-guided">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="10"></circle>
+              <polygon points="10 8 16 12 10 16 10 8"></polygon>
+            </svg>
+            <span>Guided</span>
+          </button>
+          <button type="button" class="view-tab" role="tab" aria-selected="false" data-view="map" id="tab-map">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="9" y="3" width="6" height="4" rx="1"></rect>
+              <rect x="3" y="17" width="6" height="4" rx="1"></rect>
+              <rect x="15" y="17" width="6" height="4" rx="1"></rect>
+              <path d="M12 7v4"></path>
+              <path d="M6 17v-3a3 3 0 0 1 3-3h6a3 3 0 0 1 3 3v3"></path>
+            </svg>
+            <span>Full Flowchart</span>
+          </button>
+          <button type="button" class="view-tab" role="tab" aria-selected="false" data-view="library" id="tab-library">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="3" y="3" width="7" height="7" rx="1.5"></rect>
+              <rect x="14" y="3" width="7" height="7" rx="1.5"></rect>
+              <rect x="3" y="14" width="7" height="7" rx="1.5"></rect>
+              <rect x="14" y="14" width="7" height="7" rx="1.5"></rect>
+            </svg>
+            <span>All Responses</span>
+          </button>
+        </nav>
+
+        <button type="button" class="theme-toggle" id="theme-toggle" aria-pressed="false" aria-label="Switch to dark mode" title="Toggle light and dark mode">
+          <svg class="theme-icon theme-icon-moon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+          <svg class="theme-icon theme-icon-sun" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="5"></circle>
+            <line x1="12" y1="1" x2="12" y2="3"></line>
+            <line x1="12" y1="21" x2="12" y2="23"></line>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+            <line x1="1" y1="12" x2="3" y2="12"></line>
+            <line x1="21" y1="12" x2="23" y2="12"></line>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+          </svg>
+          <span class="theme-toggle-label">Dark</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="main-shell" id="top">
+    <!-- ================================================================
+         VIEW 1: GUIDED INTERACTIVE FLOWCHART
+         ================================================================ -->
+    <section class="view-panel is-active" id="view-guided" role="tabpanel" aria-labelledby="tab-guided">
+      <div class="hero-intro" id="hero-intro">
+        <p class="eyebrow">Workplace Diplomacy Engine</p>
+        <h1>Say what you mean, without triggering an HR meeting.</h1>
+        <p class="hero-lead">
+          Follow the flowchart below to pinpoint the most impeccably polite response for your current inbox, calendar, or Slack predicament.
+        </p>
+      </div>
+
+      <!-- Breadcrumb Decision Trail -->
+      <div class="trail-bar" id="trail-bar" aria-label="Your decision path">
+        <div class="trail-header">
+          <span class="trail-label">Decision trail</span>
+          <div class="trail-actions">
+            <button type="button" class="btn-ghost btn-sm" id="btn-back" disabled>
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M19 12H5"></path>
+                <polyline points="12 19 5 12 12 5"></polyline>
+              </svg>
+              Step back
+            </button>
+            <button type="button" class="btn-ghost btn-sm" id="btn-restart" disabled>
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="1 4 1 10 7 10"></polyline>
+                <path d="M3.51 15a9 9 0 1 0 2.13-9.36L1 10"></path>
+              </svg>
+              Start over
+            </button>
+          </div>
+        </div>
+        <ol class="trail-steps" id="trail-steps"></ol>
+      </div>
+
+      <!-- Active Stage: Question OR Result -->
+      <div class="stage-container" id="stage-container" aria-live="polite">
+        <!-- Populated dynamically by flowchart.js -->
+      </div>
+
+      <p class="keyboard-hint" id="keyboard-hint">
+        Tip: Use keys <kbd>1</kbd> or <kbd>2</kbd> to choose, <kbd>Backspace</kbd> to go back, and <kbd>R</kbd> to restart.
+      </p>
+    </section>
+
+    <!-- ================================================================
+         VIEW 2: FULL INTERACTIVE VISUAL FLOWCHART
+         ================================================================ -->
+    <section class="view-panel" id="view-map" role="tabpanel" aria-labelledby="tab-map" hidden>
+      <div class="panel-header">
+        <div>
+          <p class="eyebrow">Complete Decision Tree</p>
+          <h2>The Full Flowchart</h2>
+          <p class="panel-subtext">
+            Click any question node to jump straight to that step, or click any of the 9 response cards to inspect and copy it.
+          </p>
+        </div>
+        <div class="map-controls">
+          <div class="map-legend" aria-label="Flowchart legend">
+            <span class="legend-item"><span class="legend-dot is-question"></span> Question</span>
+            <span class="legend-item"><span class="legend-dot is-outcome"></span> Response</span>
+            <span class="legend-item"><span class="legend-dot is-active-path"></span> Your path</span>
+          </div>
+          <button type="button" class="btn-secondary btn-sm" id="btn-map-reset-path" hidden>Clear highlighted path</button>
+        </div>
+      </div>
+
+      <div class="flowchart-viewport" id="flowchart-viewport">
+        <div class="flowchart-canvas" id="flowchart-canvas">
+          <svg class="flowchart-svg" id="flowchart-svg" aria-hidden="true"></svg>
+          <div class="flowchart-nodes" id="flowchart-nodes"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         VIEW 3: ALL RESPONSES DIRECTORY
+         ================================================================ -->
+    <section class="view-panel" id="view-library" role="tabpanel" aria-labelledby="tab-library" hidden>
+      <div class="panel-header">
+        <div>
+          <h2>All Diplomatic Responses</h2>
+          <p class="panel-subtext">
+            In a rush? Grab the phrasing you need straight from the archive and copy it to your clipboard.
+          </p>
+        </div>
+        <div class="library-filter" role="group" aria-label="Filter by category">
+          <button type="button" class="filter-pill is-active" data-filter="all">All (9)</button>
+          <button type="button" class="filter-pill" data-filter="time">Meetings &amp; Time</button>
+          <button type="button" class="filter-pill" data-filter="info">Info &amp; Ownership</button>
+          <button type="button" class="filter-pill" data-filter="boundaries">Scope &amp; Boundaries</button>
+        </div>
+      </div>
+
+      <div class="library-grid" id="library-grid">
+        <!-- Populated dynamically by flowchart.js -->
+      </div>
+    </section>
+
+    <!-- ================================================================
+         VIEW 4: REQUEST A CONSULTATION (DEDICATED SPA VIEW, MARKETO-READY)
+         ================================================================ -->
+    <section class="view-panel" id="view-consultation" aria-labelledby="consultation-heading" hidden>
+      <div class="consultation-section" id="consultation-form">
+        <div class="consultation-back-row">
+          <button type="button" class="btn-ghost btn-sm" id="btn-consultation-back">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M19 12H5"></path>
+              <polyline points="12 19 5 12 12 5"></polyline>
+            </svg>
+            Back to flowchart
+          </button>
+        </div>
+
+        <div class="consultation-card">
+          <div class="consultation-header">
+            <p class="eyebrow">Speak With Our Team</p>
+            <h2 id="consultation-heading">Request a consultation</h2>
+            <p class="consultation-lead">
+              Need help navigating a trickier workplace challenge? Leave your details below and one of our specialists will be in touch.
+            </p>
+          </div>
+
+          <!--
+            Marketo Forms 2.0 integration:
+            To connect a live Marketo form, load forms2.min.js from your Marketo instance
+            and call MktoForms2.loadForm('//app-xxxx.marketo.com', 'XXX-XXX-XXX', FORM_ID)
+            targeting a <form id="mktoForm_FORM_ID"></form>. The field names below match
+            standard Marketo SOAP/API field names (FirstName, LastName, Email, Company, Title, Phone).
+          -->
+          <form id="mktoForm_consultation" class="mktoForm consultation-form" data-marketo-form="true" novalidate>
+            <div class="consultation-grid">
+              <div class="mktoFormRow form-field">
+                <div class="mktoFieldWrap mktoRequiredField">
+                  <label class="mktoLabel" for="FirstName">
+                    First name <span class="mktoAsterix" aria-hidden="true">*</span>
+                  </label>
+                  <input
+                    class="mktoField mktoTextField"
+                    id="FirstName"
+                    name="FirstName"
+                    type="text"
+                    autocomplete="given-name"
+                    placeholder="Alex"
+                    required
+                  />
+                  <span class="field-error" id="error-FirstName" role="alert"></span>
+                </div>
+              </div>
+
+              <div class="mktoFormRow form-field">
+                <div class="mktoFieldWrap mktoRequiredField">
+                  <label class="mktoLabel" for="LastName">
+                    Last name <span class="mktoAsterix" aria-hidden="true">*</span>
+                  </label>
+                  <input
+                    class="mktoField mktoTextField"
+                    id="LastName"
+                    name="LastName"
+                    type="text"
+                    autocomplete="family-name"
+                    placeholder="Taylor"
+                    required
+                  />
+                  <span class="field-error" id="error-LastName" role="alert"></span>
+                </div>
+              </div>
+
+              <div class="mktoFormRow form-field">
+                <div class="mktoFieldWrap mktoRequiredField">
+                  <label class="mktoLabel" for="Email">
+                    Business email <span class="mktoAsterix" aria-hidden="true">*</span>
+                  </label>
+                  <input
+                    class="mktoField mktoEmailField"
+                    id="Email"
+                    name="Email"
+                    type="email"
+                    autocomplete="email"
+                    placeholder="alex.taylor@company.co.uk"
+                    required
+                  />
+                  <span class="field-error" id="error-Email" role="alert"></span>
+                </div>
+              </div>
+
+              <div class="mktoFormRow form-field">
+                <div class="mktoFieldWrap mktoRequiredField">
+                  <label class="mktoLabel" for="Company">
+                    Company name <span class="mktoAsterix" aria-hidden="true">*</span>
+                  </label>
+                  <input
+                    class="mktoField mktoTextField"
+                    id="Company"
+                    name="Company"
+                    type="text"
+                    autocomplete="organization"
+                    placeholder="Acme Ltd"
+                    required
+                  />
+                  <span class="field-error" id="error-Company" role="alert"></span>
+                </div>
+              </div>
+
+              <div class="mktoFormRow form-field">
+                <div class="mktoFieldWrap mktoRequiredField">
+                  <label class="mktoLabel" for="Title">
+                    Job title <span class="mktoAsterix" aria-hidden="true">*</span>
+                  </label>
+                  <input
+                    class="mktoField mktoTextField"
+                    id="Title"
+                    name="Title"
+                    type="text"
+                    autocomplete="organization-title"
+                    placeholder="Head of Operations"
+                    required
+                  />
+                  <span class="field-error" id="error-Title" role="alert"></span>
+                </div>
+              </div>
+
+              <div class="mktoFormRow form-field">
+                <div class="mktoFieldWrap mktoRequiredField">
+                  <label class="mktoLabel" for="Phone">
+                    Work phone <span class="mktoAsterix" aria-hidden="true">*</span>
+                  </label>
+                  <input
+                    class="mktoField mktoTelField"
+                    id="Phone"
+                    name="Phone"
+                    type="tel"
+                    autocomplete="tel"
+                    placeholder="+44 20 7946 0958"
+                    required
+                  />
+                  <span class="field-error" id="error-Phone" role="alert"></span>
+                </div>
+              </div>
+            </div>
+
+            <div class="mktoButtonRow consultation-submit-row">
+              <button type="submit" class="mktoButton btn-primary">
+                Request a consultation
+              </button>
+              <p class="consultation-note">All fields marked <span class="mktoAsterix">*</span> are required.</p>
+            </div>
+          </form>
+
+          <div class="consultation-success" id="consultation-success" hidden>
+            <div class="consultation-success-badge" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="20 6 9 17 4 12"></polyline>
+              </svg>
+            </div>
+            <h3>Thank you, your consultation request has been received</h3>
+            <p>We will follow up via your business email shortly to arrange a convenient time.</p>
+            <button type="button" class="btn-secondary btn-sm" id="btn-consultation-reset">Submit another enquiry</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="app-footer">
+    <div class="footer-inner">
+      <p>Crafted for polite emails, composed Slack replies, and surviving calendar invites. Click any response to copy it straight to your clipboard.</p>
+      <a href="#consultation" class="btn-primary footer-cta" id="btn-footer-consultation">
+        Request a consultation
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <line x1="5" y1="12" x2="19" y2="12"></line>
+          <polyline points="12 5 19 12 12 19"></polyline>
+        </svg>
+      </a>
+      <button type="button" class="btn-secondary footer-cta" id="btn-footer-return" hidden>
+        Return to flowchart
+      </button>
+    </div>
+  </footer>
+
+  <!-- Toast notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite" aria-atomic="true"></div>
+</body>
+</html>

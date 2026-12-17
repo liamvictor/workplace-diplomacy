@@ -1,0 +1,38 @@
+ORIGINAL PAYOFFS (FOR REFERENCE ONLY)
+=====================================
+
+1. The Calendar Shield (r5 | Meetings & Time)
+Response: Perhaps we should establish whether this requires a meeting before putting something in everyone's diary.
+Subtext: This could have been a three-line email and you know it.
+
+2. The Closed Loop (r2 | Meetings & Time)
+Response: I'm happy to revisit this conversation when there's something new to discuss.
+Subtext: We have already talked this to death. Come back with new facts or leave it alone.
+
+3. The Gentle Gavel (r9 | Meetings & Time)
+Response: I think we need to be mindful of everyone's time.
+Subtext: Wrap it up, please - we all have actual work to do.
+
+4. The Classic Receipt (r8 | Info & Ownership)
+Response: As outlined in my previous email, all the information you need has already been provided.
+Subtext: Scroll up and read the email I already spent twenty minutes writing.
+
+5. The Boundary Bounce (r7 | Info & Ownership)
+Response: I'm happy to support, but I think ownership of this should remain with you.
+Subtext: Not my circus, not my monkeys. Nice try, though.
+
+6. The Polite "Google It" (r1 | Info & Ownership)
+Response: I'd encourage you to explore the resources available to you before coming back to me.
+Subtext: Have you considered searching the intranet, reading the docs, or trying Google first?
+
+7. The Diplomatic Deflection (r4 | Scope & Boundaries)
+Response: I appreciate your input, but I'm comfortable with the approach I've taken.
+Subtext: Thank you for the unsolicited feedback, which I will now politely ignore.
+
+8. The Eisenhower Check (r6 | Scope & Boundaries)
+Response: I think it's important that we distinguish between urgency and importance.
+Subtext: Your poor planning does not constitute an emergency on my end.
+
+9. The Reality Check (r3 | Scope & Boundaries)
+Response: I'm not sure your expectations are aligned with the resources and time available.
+Subtext: You are asking for a miracle with two pounds and an afternoon.
